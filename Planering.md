@@ -15,7 +15,8 @@ Irene är en glömsk människa - även fast hon gått på skolan Skola i tre år
 
 ## Layout - CRAP och Rule of thirds
 
-(mockups och sitemaps will be added soon)
+![](http://i.imgur.com/w9iRCLo.jpg?1)
+(restrerande sidor kommer alltså se ut på ungefär samma vis, men med annorlunda information där nonsenstexten står)
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
 Min hemsida kommer gå i nyanser av blått (då det inger ett slags lugn) - och bakgrundsfärger eller eventuella detaljer kan gå i nyanser av antingen blått eller ljust grått. Just för att undvika otrevliga skärningar mellan färgerna och ge ett mer estetiskt tilltalande utseende. Utformningen kommer vara enkel, med en meny i överkanten och information i rutor mitt på hemsidan (även bilder här).
