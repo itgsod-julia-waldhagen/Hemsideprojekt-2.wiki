@@ -15,7 +15,11 @@ Irene är en glömsk människa - även fast hon gått på skolan Skola i tre år
 
 ## Layout - CRAP och Rule of thirds
 
+För mobilskärmer:
 ![](http://i.imgur.com/w9iRCLo.jpg?1)
+
+För datorer:
+![](http://imgur.com/j1AYLaS)
 (restrerande sidor kommer alltså se ut på ungefär samma vis, men med annorlunda information där nonsenstexten står)
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
