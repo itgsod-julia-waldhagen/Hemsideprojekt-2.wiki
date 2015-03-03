@@ -1,7 +1,7 @@
 ## Kundbeskrivning
 Min kund är ett företag, eller närmare bestämt en skola vid namn Skolan. De vill ha en hemsida för elever, lärare och föräldrar som en plattform där de kan få ut information, samla uppgifter och omdömen men även med funktionen där föräldrar kan anmäla sina barn frånvarande. De är inte så tekniska på skolan Skola, så därför behöver de hjälp att skapa en mycket enkelt sida - med tydlig struktur och uppbyggnad så att ingen information ska rinna ut i sanden.
 
-## Målgrupper
+## Målgrupper och scenarios
 Målgrupperna för denna uppgift är väldigt breda - då både föräldrar och elever ska använda samma sida. Åldersgruppen kommer vara allt från 15 till 50 år, vilket betyder att sidan måste vara anpassad för alla de här olika människorna. De tre huvudsakerna man kommer behöva besöka siten för är - omdömen (för elever och föräldrar), inspektera sitt schema (elever) och anmäla frånvaro (föräldrar). På huvudsidan av siten ska det även finnas en slags "anslagstavla", där aktuell eller akut information kan dyka upp.
 
 ### Kalle, 15 år, studerande
@@ -19,7 +19,7 @@ För mobilskärmer:
 ![](http://i.imgur.com/w9iRCLo.jpg?1)
 
 För datorer:
-![](http://imgur.com/j1AYLaS)
+![](http://i.imgur.com/j1AYLaS.jpg?1)
 (restrerande sidor kommer alltså se ut på ungefär samma vis, men med annorlunda information där nonsenstexten står)
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
