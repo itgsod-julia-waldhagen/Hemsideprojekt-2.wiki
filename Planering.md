@@ -20,7 +20,8 @@ För mobilskärmer:
 
 För datorer:
 ![](http://i.imgur.com/j1AYLaS.jpg?1)
-(restrerande sidor kommer alltså se ut på ungefär samma vis, men med annorlunda information där nonsenstexten står)
+
+(ignorera skillnaderna i nyanser mellan bilderna, sidan kommer gå i samma typ av nyans senare men Illustrator ville inte samarbeta)
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
 Min hemsida kommer gå i nyanser av blått (då det inger ett slags lugn) - och bakgrundsfärger eller eventuella detaljer kan gå i nyanser av antingen blått eller ljust grått. Just för att undvika otrevliga skärningar mellan färgerna och ge ett mer estetiskt tilltalande utseende. Utformningen kommer vara enkel, med en meny i överkanten och information i rutor mitt på hemsidan (även bilder här).
