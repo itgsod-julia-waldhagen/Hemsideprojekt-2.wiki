@@ -28,3 +28,5 @@ Min hemsida kommer gå i nyanser av blått (då det inger ett slags lugn) - och 
 
 För att leva upp till både den första och sista bokstaven i CRAP (contrast och proximity), kommer nyanserna och färgerna på hemsidan att bli ett verktyg för att skilja på saker som är olika, men gruppera saker som hör ihop och bör ses som objekt av en större grupp. Den andra bokstaven i CRAP kommer uppnås genom att alla undersidor på hemsidan genomsyras av samma layout, med menyn upptill och liknande uppbyggnad grundsidan. Allt detta kommer sedan bidra till den tredje bokstaven i CRAP (alignment), vilket kommer ge hemsidan ett slags "flow" och en känsla av samhörighet, att allt hör ihop och är sammankopplat på ett smart sätt. Enligt Rule of Thirds kommer informationen att ligga i mitten av synfältet, för att fånga läsarnas uppmärksamhet, och vidare kommer alla element hänga ihop för att få en bra behaglig hemsida.
 
+![](http://i.imgur.com/Wow6eTH.jpg?1)
+(och såhär ser slutligen mockupen ut)
