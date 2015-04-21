@@ -5,7 +5,7 @@ Min kund är ett företag, eller närmare bestämt en skola vid namn Skolan. De 
 Målgrupperna för denna uppgift är väldigt breda - då både föräldrar och elever ska använda samma sida. Åldersgruppen kommer vara allt från 15 till 50 år, vilket betyder att sidan måste vara anpassad för alla de här olika människorna. De tre huvudsakerna man kommer behöva besöka siten för är - omdömen (för elever och föräldrar), inspektera sitt schema (elever) och anmäla frånvaro (föräldrar). På huvudsidan av siten ska det även finnas en slags "anslagstavla", där aktuell eller akut information kan dyka upp.
 
 ### Kalle, 15 år, studerande
-Kalle har haft lite svårt i svenskan och hans mamma är inte så glad över hans betyg. Han har försökt att gömma sina katastrofala resultat genom att slänga alla prov han fått tillbaka, men nu begär hans lärare att hans mamma får se omdömena. Kalle behöver därför en sida där han kan visa hur det gått för honom i kursen, men som inte är för svåra att navigera då han som sagt inte är den bästa på att läsa.
+Kalle har haft lite svårt i svenskan och hans mamma är inte så glad över hans betyg. Han har försökt att gömma sina katastrofala resultat genom att slänga alla prov han fått tillbaka, men nu begär hans lärare att hans mamma får se omdömena. Kalle behöver därför en sida där han kan visa hur det gått för honom med uppgifterna, men som inte är för svåra att navigera då han som sagt inte är den bästa på att läsa.
 
 ### Charlotte, 45 år, advokat
 Charlottes barn Fredrik och Reine har åkt på en vidunderlig fågelinfluensa och är båda sängliggande. Charlotte har ingen möjlighet att åka till skolan för att anmäla dem sjuka, då hon måste jobba hemifrån för att ens få vara hemma med sina barn. Varken Fredrik eller Reine kommer ihåg numret till receptionen på skolan, så Charlotte behöver en hemsida där hon kan anmäla sina barn sjuka så att de faktiskt får rätt närvaro denna månad också.
@@ -22,6 +22,8 @@ För datorer:
 ![](http://i.imgur.com/j1AYLaS.jpg?1)
 
 (ignorera skillnaderna i nyanser mellan bilderna, sidan kommer gå i samma typ av nyans som första bilden senare men Illustrator ville inte samarbeta)
+
+**Update**: Som ett extra tillägg i tanken med Rule of thirds kommer indexsidan på hemsidan också innehålla ett bildspel/en bild under kalendern, för att estetiken ska bli mer avrundad och snygg.
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
 Min hemsida kommer gå i nyanser av blått (då det inger ett slags lugn) - och bakgrundsfärger eller eventuella detaljer kan gå i nyanser av antingen blått eller ljust grått. Just för att undvika otrevliga skärningar mellan färgerna och ge ett mer estetiskt tilltalande utseende. Utformningen kommer vara enkel, med en meny i överkanten och information i rutor mitt på hemsidan (även bilder här).
