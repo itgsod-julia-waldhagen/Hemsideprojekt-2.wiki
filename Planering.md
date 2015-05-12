@@ -23,7 +23,7 @@ För datorer:
 
 (ignorera skillnaderna i nyanser mellan bilderna, sidan kommer gå i samma typ av nyans som första bilden senare men Illustrator ville inte samarbeta)
 
-**Update**: Som ett extra tillägg i tanken med Rule of thirds kommer indexsidan på hemsidan också innehålla ett bildspel/en bild under kalendern, för att estetiken ska bli mer avrundad och snygg.
+**Update**: Som ett extra tillägg i tanken med Rule of thirds kommer indexsidan på hemsidan också innehålla ett bildspel/en bild under kalendern, för att estetiken ska bli mer avrundad och snygg. Bilderna är hämtade på en creative common-sida där man alltså har tillåtelse att använda bilderna på privata arbeten - enligt etiska lagar och riktiga förbud som finns på nätet. Den bild där elever är närvarande är också långt ifrån, så elevernas ansikten blir mer eller mindre oigenkännliga - vilket ju också stöder den etik kring bilder på nätet som finns, då föräldrars tillåtelse krävs för studenternass medverkande på bilder.
 
 För ett sådant här projekt tänker jag att layouten på hemsidan måste passa en mängd olika åldrar och ändamål - men främst av allt vara sammanhängande och tydlig, för att äldre människor som inte har koll på tekniken också förstår.
 Min hemsida kommer gå i nyanser av blått (då det inger ett slags lugn) - och bakgrundsfärger eller eventuella detaljer kan gå i nyanser av antingen blått eller ljust grått. Just för att undvika otrevliga skärningar mellan färgerna och ge ett mer estetiskt tilltalande utseende. Utformningen kommer vara enkel, med en meny i överkanten och information i rutor mitt på hemsidan (även bilder här).
